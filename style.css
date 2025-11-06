@@ -1,0 +1,65 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+header{
+    background-color: rgba(23, 150, 196, 0.921);
+    text-align: center;
+    text-decoration: none;
+    color: aliceblue;
+    list-style-type: none;
+
+}
+.dodge {
+    text-align: center;
+    list-style-type: none;
+    background-color: transparent;
+    display:flex;
+    justify-content: center;
+}
+
+Ul li{
+    float: left;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+ul li a {
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: larger;
+
+}
+
+ul li a:hover {
+  background-color: transparent;
+  opacity: 50%;
+}
+section.audi{
+    text-align: center;
+    background-image: url('alphes.jpeg');
+    opacity: 70%;
+    height: 60px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    padding: 20%;
+    background-size: cover;
+}
+#btn{
+    background-color: rgba(23, 150, 196, 0.921);
+     text-decoration: none;
+     font-size: x-large;
+     color: aliceblue;
+     padding: 10px;
+     border-radius:20px;
+
+}
+#btn:hover{
+    opacity: 50%;
+}
+.audi{
+    color: aliceblue;
+}

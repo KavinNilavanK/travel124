@@ -1,0 +1,117 @@
+.dodge {
+    text-align: center;
+    list-style-type: none;
+    background-color: transparent;
+    display:flex;
+    justify-content: center;
+    
+
+}
+
+Ul li{
+    float: left;
+    text-decoration: none;
+    list-style-type: none;
+    
+
+}
+
+ul li a {
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: larger;
+
+}
+
+ul li a:hover {
+  background-color: transparent;
+  opacity: 50%;
+}
+#s{
+    background-color: transparent;
+
+}
+*{
+    margin: 0px;
+    padding: 0%;
+}
+header{
+    background-color: rgba(23, 150, 196, 0.921);
+    text-align: center;
+    text-decoration: none;
+    color: aliceblue;
+    list-style-type: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.benz {
+  background-color: #f4f4f4;
+  padding: 40px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.caddi {
+  width: 500px;
+  margin: 0 auto;
+  background-color: hsl(0, 0%, 100%);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: hsl(0, 0%, 20%);
+}
+
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: hsl(0, 0%, 33%);
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+
+input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+#b {
+  width: 450px;
+  padding: 12px;
+  background-color: hsl(207, 100%, 42%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#b:hover {
+  background-color: hsl(205, 98%, 34%);
+  opacity: 50%;
+}

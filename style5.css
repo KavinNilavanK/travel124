@@ -1,0 +1,92 @@
+.dodge {
+    text-align: center;
+    list-style-type: none;
+    background-color: transparent;
+    display:flex;
+    justify-content: center;
+    
+
+}
+
+Ul li{
+    float: left;
+    text-decoration: none;
+    list-style-type: none;
+    
+
+}
+
+ul li a {
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: larger;
+
+}
+
+ul li a:hover {
+  background-color: transparent;
+  opacity: 50%;
+}
+#s{
+    background-color: transparent;
+
+}
+*{
+    margin: 0px;
+    padding: 0%;
+}
+header{
+    background-color: rgba(23, 150, 196, 0.921);
+    text-align: center;
+    text-decoration: none;
+    color: aliceblue;
+    list-style-type: none;
+}
+.benz{
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   color: aliceblue;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#a{
+    color: black;
+    border-radius: 20px;
+    width: 220px;
+    height: 30px;
+    text-align: center;
+}
+.caddi{
+    position: center;
+    width: 400px;
+    height: 500px;
+    background: scroll;
+    background-color: rgba(23, 150, 196, 0.921);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding-left: 50px;
+}
+#b{
+    width: 225px;
+    height: 30px;
+    border-radius: 20px;
+}
+h2{
+    font-size: xx-large;
+    color: aliceblue;
+}
+.benz{
+    margin-left: 600px;
+    padding-left: 20px;
+    justify-content: center;
+    overflow: hidden;
+
+}

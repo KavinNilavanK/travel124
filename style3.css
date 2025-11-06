@@ -1,0 +1,113 @@
+.dodge {
+    text-align: center;
+    list-style-type: none;
+    background-color: transparent;
+    display:flex;
+    justify-content: center;
+    
+
+}
+.h{
+    margin-left: auto;
+}
+
+Ul li{
+    float: left;
+    text-decoration: none;
+    list-style-type: none;
+    
+
+}
+
+ul li a {
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: larger;
+
+}
+
+
+*{
+    margin: 0px;
+    padding: 0%;
+}
+header {
+    background-color: rgba(23, 150, 196, 0.921);
+    text-align: center;
+    text-decoration: none;
+    color: aliceblue;
+        list-style-type: none;}
+#hot{
+    border-radius: 20px;
+    background-size: cover;
+    height: 100px;
+    margin: 0px;
+}
+#h{
+    text-decoration: none;
+    color: white;
+    background-color: rgba(23, 150, 196, 0.921);
+    border-radius: 20px;
+    padding: 4px;
+
+}
+#h:hover{
+    opacity: 70%;
+}
+.ho{
+    margin: 10px;
+}
+.card-container {
+  display: flex;
+  
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+}
+
+.card h3 {
+  margin: 15px;
+  font-size: 1.4em;
+  color: #0077cc;
+}
+
+.card p {
+  margin: 0 15px 15px;
+  font-size: 0.95em;
+  color: black;
+}
+
+.card a {
+  display: block;
+  margin: 0 15px 15px;
+  padding: 10px;
+  background-color: rgb(10, 117, 189);
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.ho .cnt h2,h4{
+  text-align: center;
+  color: #0077cc;
+}
